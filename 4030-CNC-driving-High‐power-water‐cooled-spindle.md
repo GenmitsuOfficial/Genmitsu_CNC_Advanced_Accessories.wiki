@@ -35,7 +35,6 @@
 
 ### Wiring 
 
-
 - MK100 + High-power water-cooled spindle wiring
 <img width="230" alt="image" src="https://github.com/user-attachments/assets/4cf2a101-244c-4bb0-901e-c51f2bc8c7de" />
 
@@ -44,8 +43,10 @@
 
 ### MK100 Settings
 
-- ​​Set parameter P0-02 to 1​​ (Enable MK100 using ​External terminal control)​​   
+ - ​​Set parameter P0-02 to 1​​ (Enable MK100 using ​External terminal control)​​   
 
-​- Set parameter P0-03 to 2​ (Main frequency source = ​​A11 port (0-10V analog signal))​
+​ - Set parameter P0-03 to 2​ (Main frequency source = ​​A11 port (0-10V analog signal)) 
+
+​
 
 
